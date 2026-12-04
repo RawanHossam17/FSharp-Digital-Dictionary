@@ -16,5 +16,7 @@
     <Compile Include="src/UI/AddWordForm.fs" />
     <Compile Include="src/UI/EditWordForm.fs" />
     <Compile Include="src/UI/MainForm.fs" />
+    <Compile Include="src/Program.fs" />
   </ItemGroup>
 </Project>
+
