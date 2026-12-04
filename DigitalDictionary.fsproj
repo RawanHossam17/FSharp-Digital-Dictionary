@@ -5,5 +5,17 @@
     <UseWindowsForms>true</UseWindowsForms>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
   </PropertyGroup>
-  <!-- Add F# Compile items here in dependency order after implementing the source files. -->
+  <ItemGroup>
+    <Compile Include="src/Models/Word.fs" />
+    <Compile Include="src/Core/DictionaryCore.fs" />
+    <Compile Include="src/Features/AddWord.fs" />
+    <Compile Include="src/Features/UpdateWord.fs" />
+    <Compile Include="src/Features/DeleteWord.fs" />
+    <Compile Include="src/Services/SearchService.fs" />
+    <Compile Include="src/Services/StorageService.fs" />
+    <Compile Include="src/UI/AddWordForm.fs" />
+    <Compile Include="src/UI/EditWordForm.fs" />
+    <Compile Include="src/UI/MainForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
 </Project>
