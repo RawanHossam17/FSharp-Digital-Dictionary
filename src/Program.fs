@@ -1,8 +1,15 @@
+
 open System
 open System.Windows.Forms
+open DictApp.UI.MainForm
 
-[<EntryPoint; STAThread>]
-let main _ =
+[<STAThread>]
+[<EntryPoint>]
+let main argv =
+
     Application.EnableVisualStyles()
-    Application.Run(new Form(Text = "Dictionary"))
+    Application.SetCompatibleTextRenderingDefault(false)
+
+    Application.Run(create())
+
     0
